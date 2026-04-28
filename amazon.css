@@ -1,0 +1,371 @@
+*
+{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+body{
+    background-color: rgb(224, 247, 220);
+}
+.navbar
+{
+  height: 60px;
+  background-color: #0f1111;
+  color: white;
+  display:flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.nav-logo
+{
+    height: 50px;
+    width: 120px;
+    display: flex;
+    justify-items: left center;
+    align-items: center;
+}
+.logo
+{
+    background-image: url("amzlogo.png");
+    height: 40px;
+    width: 100%;
+    background-size: cover;
+}
+.border
+{
+border: 2px solid transparent;
+
+}
+.border:hover
+{
+    border:2px solid white;
+}
+.add-first
+{
+color:#cccccc;
+font-size: 0.5rem;
+margin-left: 20px;
+}
+.add-second
+{
+color:white;
+font-size: 1rem;
+}
+.add-icon
+{
+    display: flex;
+    justify-content: center;
+}
+.nav-search
+{    
+    display: flex; 
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height:40px;
+    border-radius: 5px;
+}
+.nav-search:hover
+{
+border:2px solid orange
+}
+.search-select
+{
+    background-color: #f3f3f3;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    width: 50px;
+    text-align: center;
+    border:none;
+
+}
+.search-input
+{
+    width:100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon
+{  display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    font-size: 1.3rem;
+    background-color: rgba(214, 198, 15, 0.402);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+}
+
+span
+{
+font-size: 0.7rem;
+}
+
+.nav-second
+{
+    font-size: 0.85rem;
+    font-weight: 700px;
+}
+.nav-cart i
+{
+    font-size: 35px;
+}
+.panel
+{   
+    display: flex;
+    background-color: #222f3d;
+    color: white;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    
+    
+    
+    
+}
+.panel-all
+{
+    display:flex;
+    margin-left: 30px;
+    
+    align-items: left;
+    width: 150px;
+    height: 30px;
+}
+.set 
+{ margin-left: 10px;
+    display:flex;
+    align-items: left ;
+    justify-content: center;
+    
+}
+.set1
+{   margin-left: 35px;
+    display:flex;
+    align-items: left;
+    justify-content: center;
+    
+}
+.panel-op p
+{
+    display: flex;
+    align-items: left;
+    
+    margin-right:30px
+}
+.panel-op
+{
+  display:flex;
+    align-items: left;
+    justify-content: center;
+    
+    width: 700px;
+    height:30px;  
+}
+.panelll
+{   margin-left: 30px;
+    height:30px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: right;
+    
+}
+
+.hero-section
+{
+    background-image: url("image1.jpg");
+    height:350px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+}
+.hero-msg
+{
+    background-color: white;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    width:80%;
+    margin-bottom: 40px;
+
+}
+.hero-msg a
+{
+color:#007185;
+}
+.content
+{   background-color: rgb(224, 247, 220);
+    display: flex;
+    justify-content: space-evenly;
+}
+.box
+{   background-color: white;
+    border:2px solid black;
+    height:400px;
+    width:23%;
+    padding: 20px,0px,15px;
+    font-size: 10px;
+}
+.box-img
+{
+    height: 300px;
+    width:18;
+    background-size: cover ;
+    margin-left: 10px;
+    margin-top: 20px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+.pp
+{   margin-left: 10px;
+    color: skyblue;
+    font-size: 16px;
+}
+.hh
+{
+   margin-top: 10px;
+   margin-left: 10px;
+}
+
+.picinbox
+{ margin-top:20px;
+    margin-left: 15px;
+width: 260px;
+height:120px;
+
+display:flex;
+justify-content: space-evenly;
+}
+
+.insidepic
+{
+  
+  height:80px;
+  width:110px;
+  font-size: 10px;
+}
+.insidepic p
+{
+    font-size: 12px;
+    color: black;
+}
+.textatend
+{
+  margin-left: 10px;
+  margin-top: 20px;
+  width:40;
+  text-align: left;
+  font-size: 16px;
+  color: skyblue;
+}
+.insidepic1
+{
+  
+  height:160px;
+  width:260px;
+  font-size: 10px;
+}
+.insidepic1 p
+{
+    font-size: 12px;
+    color: black;
+}
+
+
+.textatend1
+{
+  margin-left: 30px;
+  margin-top: 50px;
+  width:40;
+  text-align: left;
+  font-size: 16px;
+  color: skyblue;
+}
+.content1
+{   margin-top: 20px;
+    background-color: rgb(224, 247, 220);
+    display: flex;
+    justify-content: space-evenly;
+}
+.slider
+{   margin-top: 20px;
+    height:350px;
+    background-color: white;
+    
+}
+
+.hh11
+{ font-size: 20px;
+   margin-top: 20px;
+   margin-left: 10px;
+   display: flex;
+   align-items: left;
+}
+.inslider
+{   margin-top: 20px;
+    height:290px;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.textatend2
+{
+  margin-left: 30px;
+  margin-top: 45px;
+  width:40;
+  text-align: left;
+  font-size: 16px;
+  color: skyblue;
+}
+.sig
+{   
+     height: 250px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;      
+    justify-content: center;  
+    background-color: white;
+    gap: 1px; 
+    margin-top: 20px;
+}
+.insig
+{
+   border-radius: 100px;
+    height: 40px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: yellow;
+    font-size: 12px;
+}
+.back
+{
+    height: 50px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: #34758a;
+    color: #f3f3f3;
+    font-size: 8px;
+}
+
+.foot-panel1
+{
+    background-color: #222f3d;
+    color:white;
+    height: 300px;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    column-gap:10px;
+}
